@@ -1,2 +1,2 @@
 # pep-recolons
-Presa de decisiomns
+Presa de decisions
